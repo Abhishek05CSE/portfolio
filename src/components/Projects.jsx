@@ -3,15 +3,30 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 
 const projectList = [
+   
   {
     title: 'Portfolio Website',
     description: 'A sleek personal portfolio built with React, Node and styled with Bootstrap.',
-    link: 'https://aman-tripathi15.vercel.app',
+     
   },
   {
-    title: 'E-commerce Store',
-    description: 'Full-stack MERN application with cart, auth, and payment integration.',
-    link: 'https://your-ecommerce-link.com',
+    title: 'hospital management system',
+    description: 'A comprehensive hospital management system built with React, Node, MongoDB and styled with Tailwind Css.',
+  },
+  {
+    title: 'Backend-Auth-System',
+    description: 'A secure authentication system using Node.js, Express, and JWT.',
+    link: '',
+  },
+  {
+    title: 'Chat Application',
+    description: 'A real-time chat application with WebSocket integration.',
+    link: '',
+  },
+  {
+    title: 'Gmail Clone',
+    description: 'A responsive Gmail clone built with React,Expressjs,MongoDB and Nodejs.',
+    link: '',
   },
   {
     title: 'Blog Platform',

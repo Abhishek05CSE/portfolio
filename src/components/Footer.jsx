@@ -8,22 +8,22 @@ const Footer = () => {
 
         {/* NAME */}
         <h4 className="text-[1.2rem] text-[#00d4ff] mb-3 drop-shadow-[0_0_10px_#00d4ff]">
-          Aman Tripathi
+          Abhishek
         </h4>
 
         {/* ICONS */}
         <div className="flex justify-center gap-6 text-[#00d4ff] text-xl">
-          <a href="https://github.com/Aman15tripathi" target="_blank" rel="noopener noreferrer"
+          <a href="https://github.com/Abhishek05CSE" target="_blank" rel="noopener noreferrer"
             className="hover:text-white hover:drop-shadow-[0_0_15px_#00d4ff] transition">
             <FaGithub />
           </a>
 
-          <a href="https://linkedin.com/in/aman-tripathi-b00564276" target="_blank" rel="noopener noreferrer"
+          <a href="https://www.linkedin.com/in/abhishek-6937132b6/?trk=opento_sprofile_details" target="_blank" rel="noopener noreferrer"
             className="hover:text-white hover:drop-shadow-[0_0_15px_#00d4ff] transition">
             <FaLinkedin />
           </a>
 
-          <a href="mailto:amantripathineel@gmail.com"
+          <a href="mailto:abhishekabhishek1208@gmail.com"
             className="hover:text-white hover:drop-shadow-[0_0_15px_#00d4ff] transition">
             <FaEnvelope />
           </a>
@@ -31,7 +31,7 @@ const Footer = () => {
 
         {/* COPYRIGHT */}
         <p className="text-sm mt-4 text-gray-400">
-          &copy; {new Date().getFullYear()} Aman Tripathi. All rights reserved.
+          &copy; {new Date().getFullYear()} Abhishek. All rights reserved.
         </p>
 
       </div>

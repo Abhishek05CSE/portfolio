@@ -2,7 +2,7 @@ import  { useState } from 'react';
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import { GiHamburgerMenu } from 'react-icons/gi';
 import { IoMdClose } from 'react-icons/io';
-import profileImg from '../assets/profile.jpeg';
+ import profileImg from '../assets/abhi-photo.jpg';
 
 const Header = () => {
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -20,7 +20,7 @@ const Header = () => {
           <div className="w-[40px] h-[40px] rounded-full shadow-[0_0_8px_#00d4ff] overflow-hidden">
             <img
               src={profileImg}
-              alt="Aman Tripathi"
+              alt="Abhishek"
               className="w-full h-full object-cover rounded-full"
             />
           </div>
@@ -29,7 +29,7 @@ const Header = () => {
             href="/"
             className="text-[#00d4ff] text-[1.2rem] font-bold no-underline drop-shadow-[0_0_5px_#00d4ff]"
           >
-            Aman
+            Abhishek
           </a>
         </div>
 
@@ -51,17 +51,17 @@ const Header = () => {
 
         {/* DESKTOP SOCIAL */}
         <div className="hidden md:flex items-center gap-4">
-          <a href="https://github.com/Aman15tripathi" target="_blank" rel="noreferrer"
+          <a href="https://github.com/Abhishek05CSE" target="_blank" rel="noreferrer"
             className="text-[#00d4ff] text-xl hover:text-white hover:scale-110 hover:drop-shadow-[0_0_10px_#00d4ff] transition">
             <FaGithub />
           </a>
 
-          <a href="https://linkedin.com/in/aman-tripathi-b00564276" target="_blank" rel="noreferrer"
+          <a href="https://www.linkedin.com/in/abhishek-6937132b6/?trk=opento_sprofile_details" target="_blank" rel="noreferrer"
             className="text-[#00d4ff] text-xl hover:text-white hover:scale-110 hover:drop-shadow-[0_0_10px_#00d4ff] transition">
             <FaLinkedin />
           </a>
 
-          <a href="mailto:amantripathineel@gmail.com"
+          <a href="mailto:abhishekabhishek1208@gmail.com"
             className="text-[#00d4ff] text-xl hover:text-white hover:scale-110 hover:drop-shadow-[0_0_10px_#00d4ff] transition">
             <FaEnvelope />
           </a>
@@ -96,9 +96,9 @@ const Header = () => {
 
           {/* MOBILE SOCIAL */}
           <div className="flex justify-center gap-4 mt-4 text-[#00d4ff] text-xl">
-            <a href="https://github.com/Aman15tripathi" target="_blank" onClick={toggleMenu}><FaGithub /></a>
-            <a href="https://linkedin.com/in/aman-tripathi-b00564276" target="_blank" onClick={toggleMenu}><FaLinkedin /></a>
-            <a href="mailto:amantripathineel@gmail.com" onClick={toggleMenu}><FaEnvelope /></a>
+            <a href="https://github.com/Abhishek05CSE" target="_blank" onClick={toggleMenu}><FaGithub /></a>
+            <a href="https://www.linkedin.com/in/abhishek-6937132b6/?trk=opento_sprofile_details" target="_blank" onClick={toggleMenu}><FaLinkedin /></a>
+            <a href="mailto:abhishekabhishek1208@gmail.com" onClick={toggleMenu}><FaEnvelope /></a>
           </div>
         </div>
       )}

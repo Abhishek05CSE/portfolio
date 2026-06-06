@@ -25,7 +25,7 @@ const Resume = () => {
         {/* DOWNLOAD BUTTON */}
         <div data-aos="fade-up" data-aos-delay="200">
           <a
-            href="/Aman_Tripathi_Resume.pdf"
+            href="../../../../public/Abhishek_resume(2).pdf"
             target="_blank"
             rel="noopener noreferrer"
             download
@@ -54,7 +54,7 @@ const Resume = () => {
             <h3 className="text-[#00d4ff] text-xl mb-2">🛠️ Skills</h3>
             <ul className="list-disc pl-5 text-gray-300 space-y-1">
               <li><strong>Frontend:</strong> React, HTML, CSS, JavaScript, Bootstrap</li>
-              <li><strong>Backend:</strong> Node.js, Express.js, MongoDB, MySQL</li>
+              <li><strong>Backend:</strong> Node.js, Express.js, MongoDB</li>
               <li><strong>Tools:</strong> Git, GitHub, Postman, VS Code</li>
             </ul>
           </div>
@@ -66,7 +66,7 @@ const Resume = () => {
               <strong>Internship - MERN Stack Developer</strong>
             </p>
             <p className="text-gray-300">
-              Staqo, April 2024 - July 2024
+              Griffso, feb 2024 - Aug 2024
             </p>
             <ul className="list-disc pl-5 text-gray-300 space-y-1 mt-2">
               <li>Worked on full-stack features for internal dashboard systems</li>

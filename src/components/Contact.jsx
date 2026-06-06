@@ -102,17 +102,17 @@ const Contact = () => {
           data-aos="fade-up"
           data-aos-delay="600"
         >
-          <a href="mailto:amantripathineel@gmail.com" target="_blank" rel="noopener noreferrer"
+          <a href="mailto:abhishekabhishek1208@gmail.com" target="_blank" rel="noopener noreferrer"
             className="hover:text-white transition">
             <FaEnvelope />
           </a>
 
-          <a href="https://github.com/Aman15tripathi" target="_blank" rel="noopener noreferrer"
+          <a href="https://github.com/Abhishek05CSE" target="_blank" rel="noopener noreferrer"
             className="hover:text-white transition">
             <FaGithub />
           </a>
 
-          <a href="https://linkedin.com/in/AmanTripathi" target="_blank" rel="noopener noreferrer"
+          <a href="https://www.linkedin.com/in/abhishek-6937132b6/?trk=opento_sprofile_details" target="_blank" rel="noopener noreferrer"
             className="hover:text-white transition">
             <FaLinkedin />
           </a>

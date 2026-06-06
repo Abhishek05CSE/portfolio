@@ -2,7 +2,7 @@ import  { useEffect } from 'react';
 import { Typewriter } from 'react-simple-typewriter';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-import profileImg from '../assets/profile.jpeg';
+import profileImg from '../assets/abhi-photo.jpg';
 
 const Hero = () => {
   useEffect(() => {
@@ -22,7 +22,7 @@ const Hero = () => {
           <h1 className="text-4xl md:text-5xl mb-2">
             Hi, I'm{" "}
             <span className="text-[#00d4ff] drop-shadow-[0_0_10px_#00d4ff]">
-              Aman Tripathi
+              Abhishek
             </span>
           </h1>
 
@@ -71,7 +71,7 @@ const Hero = () => {
         >
           <img
             src={profileImg}
-            alt="Aman Tripathi"
+            alt="Abhishek"
             className="w-full max-w-[350px] mx-auto rounded-full border-4 border-[#00d4ff] shadow-[0_0_30px_rgba(0,212,255,0.6)] hover:scale-105 transition duration-300"
           />
         </div>
